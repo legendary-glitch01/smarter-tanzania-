@@ -1,0 +1,16 @@
+# secrets - never commit
+.env
+.env.*
+!.env.example
+
+# local data
+db.sqlite3
+*.sqlite3
+media/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
